@@ -7,7 +7,6 @@ import lombok.Setter;
 @Getter
 public class CreateUserRequest {
 
-    private String id;
     private String email;
     private String password;
 

@@ -1,6 +1,6 @@
 package com.example.chatUp.validators;
 
-import ch.qos.logback.core.util.StringUtil;
+import org.apache.commons.lang3.StringUtils;
 
 public class parameters {
 
@@ -9,7 +9,8 @@ public class parameters {
     }
 
     public  boolean isValueEmpty(String value){
-        return StringUtil.isNullOrEmpty(value);
+
+        return StringUtils.isEmpty(value) || StringUtils.isBlank(value);
     }
 
 }
