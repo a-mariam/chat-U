@@ -1,4 +1,4 @@
-package com.example.chatUp.data;
+package com.example.chatUp.data.model;
 
 import lombok.*;
 import lombok.extern.slf4j.Slf4j;
